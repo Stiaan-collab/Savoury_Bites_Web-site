@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservations | Savoury Bites</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="logo">Savoury <span>Bites</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="specials.html">Specials</a>
+      <a href="reservation.html" class="active">Reservations</a>
+      <button onclick="toggleMode()" id="modeToggle">Toggle Mode</button>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <h1>Book Your Table</h1>
+  </section>
+
+  <section class="reservation">
+    <form id="reservationForm" onsubmit="return validateForm()">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Your full name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" required>
+
+      <label for="date">Date & Time</label>
+      <input type="datetime-local" id="date" required>
+
+      <label for="guests">Number of Guests</label>
+      <input type="number" id="guests" min="1" max="20" required>
+
+      <button type="submit" class="btn">Reserve Table</button>
+    </form>
+
+    <div class="contact-info">
+      <h3>Contact Us</h3>
+      <p> Location: 12 Flavor Street, Cape Town</p>
+      <p> Cell: 021 555 6789</p>
+      <p> EmaiL: info@savourybites.co.za</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Savoury Bites Restaurant</p>
+  </footer>
+</body>
+</html>

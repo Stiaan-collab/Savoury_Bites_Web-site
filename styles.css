@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 8%;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+
+.logo-container {
+  display: flex;
+  align-items: left;
+  gap: 12px;
+ 
+}
+
+
+.logo-img {
+  width: 60px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.logo {
+  margin-top: 5px;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.logo span {
+  color: #ff4e00; 
+}
+
+
+nav a {
+  color: #f5f5f5;
+  text-decoration: none;
+  margin: 0 1rem;
+  transition: 0.3s;
+}
+nav a:hover, nav a.active {
+  color: #ff4e00;
+}
+
+
+.hero {
+  position: relative;
+  background: url('images/Hero background.jpg') center/cover no-repeat;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+.overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+.hero-content {
+  position: relative;
+  text-align: center;
+  max-width: 600px;
+}
+.hero-content h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 4rem;
+}
+.btn {
+  background: #ff4e00;
+  color: #fff;
+  padding: 0.8rem 2.8rem;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #fff;
+  color: #111;
+}
+
+.page-header {
+  text-align: center;
+  padding: 4rem 0 2rem;
+}
+.about, .menu-section, .specials, .reservation {
+  padding: 3rem 8%;
+  text-align: center;
+}
+.about h2, .menu-section h2 {
+  color: #ff4e00;
+  margin-bottom: 1rem;
+}
+
+ 
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.menu-card {
+  background: #1f1f1f;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s;
+  color: #fff;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.menu-card h3 {
+  color: #ff4e00;
+  margin: 1rem 0 0.5rem;
+  font-size: 1.3rem;
+}
+
+.menu-card p {
+  padding: 0 1rem;
+  flex-grow: 1;
+  color: #ddd;
+  font-size: 0.95rem;
+  margin-bottom: 0.8rem;
+}
+
+.menu-card span {
+  font-weight: 600;
+  color: #ff4e00;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  background: #2a2a2a;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+
+body.dark-mode .menu-card {
+  background: #2a2a2a;
+  color: #f5f5f5;
+}
+body.dark-mode .menu-card p {
+  color: #ccc;
+}
+body.dark-mode .menu-card span {
+  color: #ff7043;
+}
+
+.specials {
+  color:#e64a19;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+.special-card {
+  background: #1f1f1f;
+  border-radius: 15px;
+  overflow: hidden;
+  width: 320px;
+  transition: 0.3s;
+}
+.special-card:hover {
+  transform: scale(1.03);
+}
+.special-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.special-info {
+  padding: 1.2rem;
+}
+
+.specials p{
+  color: white;
+}
+
+
+.reservation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 3rem;
+}
+form {
+  background: #1f1f1f;
+  padding: 2rem;
+  border-radius: 15px;
+  max-width: 400px;
+  width: 100%;
+}
+form label {
+  display: block;
+  margin-top: 1rem;
+  text-align: left;
+}
+form input {
+  width: 100%;
+  padding: 0.7rem;
+  border: none;
+  border-radius: 6px;
+  margin-top: 0.3rem;
+  background: #2b2b2b;
+  color: #fff;
+}
+.contact-info {
+  text-align: left;
+  max-width: 300px;
+}
+.contact-info h3 {
+  color: #ff4e00;
+  margin-bottom: 1rem;
+}
+
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #0a0a0a;
+  color: #888;
+  margin-top: 4rem;
+}
+
+
+
+body {
+  background-color: #f8f8f8;
+  color: #222;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+body.dark-mode {
+  background-color: #1b1b1b;
+  color: #f4f4f4;
+}
+
+
+#modeToggle {
+  position: fixed;
+  top: 15px;
+  right: 20px;
+  padding: 8px 15px;
+  margin-top: 18px;
+  background-color: #ff7043;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: bold;
+}
+
+#modeToggle:hover {
+  background-color: #e64a19;
+}
+
+
